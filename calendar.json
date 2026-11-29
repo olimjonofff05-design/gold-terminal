@@ -1,180 +1,166 @@
 {
- "at": 1795836886,
+ "at": 1795969269,
  "events": [
   {
-   "title": "Flash Manufacturing PMI",
-   "time": 1795445100,
-   "impact": "Medium",
+   "title": "Chicago PMI",
+   "time": 1796049900,
+   "impact": "Low",
+   "forecast": "54.2",
+   "previous": "55.3"
+  },
+  {
+   "title": "Final Manufacturing PMI",
+   "time": 1796136300,
+   "impact": "Low",
    "forecast": "54.5",
-   "previous": "56.0"
+   "previous": "54.5"
   },
   {
-   "title": "Flash Services PMI",
-   "time": 1795445100,
+   "title": "ISM Manufacturing PMI",
+   "time": 1796137200,
    "impact": "Medium",
-   "forecast": "55.6",
-   "previous": "57.9"
+   "forecast": "55.2",
+   "previous": "55.5"
   },
   {
-   "title": "FOMC Member Williams Speaks",
-   "time": 1795467600,
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "time": 1795526100,
-   "impact": "Low",
-   "forecast": "",
-   "previous": "23.8K"
-  },
-  {
-   "title": "HPI m/m",
-   "time": 1795528800,
-   "impact": "Low",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "S&P/CS Composite-20 HPI y/y",
-   "time": 1795528800,
-   "impact": "Low",
-   "forecast": "2.7%",
-   "previous": "2.7%"
-  },
-  {
-   "title": "CB Consumer Confidence",
-   "time": 1795532400,
+   "title": "JOLTS Job Openings",
+   "time": 1796137200,
    "impact": "Medium",
-   "forecast": "92.4",
-   "previous": "91.7"
+   "forecast": "7.49M",
+   "previous": "7.52M"
   },
   {
-   "title": "Richmond Manufacturing Index",
-   "time": 1795532400,
+   "title": "Construction Spending m/m",
+   "time": 1796137200,
    "impact": "Low",
-   "forecast": "-2",
-   "previous": "-2"
-  },
-  {
-   "title": "API Weekly Statistical Bulletin",
-   "time": 1795555800,
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
+   "forecast": "0.8%",
+   "previous": "-1.9%"
   },
   {
    "title": "FOMC Member Bowman Speaks",
-   "time": 1795609500,
+   "time": 1796137200,
    "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Core PCE Price Index m/m",
-   "time": 1795613400,
-   "impact": "High",
-   "forecast": "0.3%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "Prelim GDP q/q",
-   "time": 1795613400,
-   "impact": "High",
-   "forecast": "3.5%",
-   "previous": "3.4%"
-  },
-  {
-   "title": "Prelim GDP Price Index q/q",
-   "time": 1795613400,
-   "impact": "Medium",
-   "forecast": "2.3%",
-   "previous": "2.3%"
-  },
-  {
-   "title": "Core Durable Goods Orders m/m",
-   "time": 1795613400,
+   "title": "ISM Manufacturing Prices",
+   "time": 1796137200,
    "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.5%"
+   "forecast": "71.1",
+   "previous": "75.2"
   },
   {
-   "title": "Durable Goods Orders m/m",
-   "time": 1795613400,
+   "title": "RCM/TIPP Economic Optimism",
+   "time": 1796137800,
    "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "1.8%"
+   "forecast": "49.3",
+   "previous": "48.5"
   },
   {
-   "title": "Personal Income m/m",
-   "time": 1795613400,
+   "title": "Omdia Total Vehicle Sales",
+   "time": 1796138100,
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.2%"
+   "forecast": "15.7M",
+   "previous": "15.5M"
   },
   {
-   "title": "Personal Spending m/m",
-   "time": 1795613400,
+   "title": "API Weekly Statistical Bulletin",
+   "time": 1796160600,
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.5%"
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "Unemployment Claims",
-   "time": 1795613400,
+   "title": "ADP Non-Farm Employment Change",
+   "time": 1796217300,
    "impact": "Low",
-   "forecast": "201K",
-   "previous": "203K"
-  },
-  {
-   "title": "New Home Sales",
-   "time": 1795618800,
-   "impact": "Low",
-   "forecast": "650K",
-   "previous": "676K"
+   "forecast": "80K",
+   "previous": "86K"
   },
   {
    "title": "Crude Oil Inventories",
-   "time": 1795620600,
+   "time": 1796225400,
    "impact": "Low",
-   "forecast": "2.0M",
-   "previous": "3.4M"
+   "forecast": "",
+   "previous": "1.1M"
+  },
+  {
+   "title": "Challenger Job Cuts y/y",
+   "time": 1796293800,
+   "impact": "Low",
+   "forecast": "",
+   "previous": "-71.3%"
+  },
+  {
+   "title": "Unemployment Claims",
+   "time": 1796304600,
+   "impact": "Low",
+   "forecast": "188K",
+   "previous": "189K"
+  },
+  {
+   "title": "Final Services PMI",
+   "time": 1796309100,
+   "impact": "Low",
+   "forecast": "54.7",
+   "previous": "54.7"
+  },
+  {
+   "title": "ISM Services PMI",
+   "time": 1796310000,
+   "impact": "Medium",
+   "forecast": "54.6",
+   "previous": "54.5"
+  },
+  {
+   "title": "Factory Orders m/m",
+   "time": 1796310000,
+   "impact": "Low",
+   "forecast": "0.4%",
+   "previous": "1.8%"
   },
   {
    "title": "Natural Gas Storage",
-   "time": 1795626000,
-   "impact": "Low",
-   "forecast": "-19B",
-   "previous": "20B"
-  },
-  {
-   "title": "Beige Book",
-   "time": 1795633200,
+   "time": 1796311800,
    "impact": "Low",
    "forecast": "",
-   "previous": ""
+   "previous": "-24B"
   },
   {
-   "title": "Bank Holiday",
-   "time": 1795698000,
-   "impact": "Holiday",
+   "title": "Average Hourly Earnings m/m",
+   "time": 1796391000,
+   "impact": "High",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "title": "Non-Farm Employment Change",
+   "time": 1796391000,
+   "impact": "High",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "time": 1796391000,
+   "impact": "High",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "title": "Prelim UoM Consumer Sentiment",
+   "time": 1796396400,
+   "impact": "Medium",
+   "forecast": "53.1",
+   "previous": "51.0"
+  },
+  {
+   "title": "Prelim UoM Inflation Expectations",
+   "time": 1796396400,
+   "impact": "Medium",
    "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Goods Trade Balance",
-   "time": 1795786200,
-   "impact": "Low",
-   "forecast": "-135.9B",
-   "previous": "-134.9B"
-  },
-  {
-   "title": "Prelim Wholesale Inventories m/m",
-   "time": 1795786200,
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "0.6%"
+   "previous": "4.3%"
   }
  ]
 }
