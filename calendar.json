@@ -1,5 +1,5 @@
 {
- "at": 1796049291,
+ "at": 1796101167,
  "events": [
   {
    "title": "Chicago PMI",
@@ -19,21 +19,21 @@
    "title": "ISM Manufacturing PMI",
    "time": 1796137200,
    "impact": "Medium",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5"
   },
   {
    "title": "JOLTS Job Openings",
    "time": 1796137200,
    "impact": "Medium",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M"
   },
   {
    "title": "Construction Spending m/m",
    "time": 1796137200,
    "impact": "Low",
-   "forecast": "0.8%",
+   "forecast": "0.7%",
    "previous": "-1.9%"
   },
   {
@@ -47,7 +47,7 @@
    "title": "ISM Manufacturing Prices",
    "time": 1796137200,
    "impact": "Low",
-   "forecast": "71.1",
+   "forecast": "71.4",
    "previous": "75.2"
   },
   {
@@ -61,7 +61,7 @@
    "title": "Omdia Total Vehicle Sales",
    "time": 1796138100,
    "impact": "Low",
-   "forecast": "15.7M",
+   "forecast": "15.8M",
    "previous": "15.5M"
   },
   {
@@ -96,14 +96,14 @@
    "title": "Unemployment Claims",
    "time": 1796304600,
    "impact": "Low",
-   "forecast": "188K",
+   "forecast": "190K",
    "previous": "189K"
   },
   {
    "title": "Final Services PMI",
    "time": 1796309100,
    "impact": "Low",
-   "forecast": "54.7",
+   "forecast": "54.8",
    "previous": "54.7"
   },
   {
@@ -138,7 +138,7 @@
    "title": "Non-Farm Employment Change",
    "time": 1796391000,
    "impact": "High",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K"
   },
   {
@@ -152,7 +152,7 @@
    "title": "Prelim UoM Consumer Sentiment",
    "time": 1796396400,
    "impact": "Medium",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0"
   },
   {
