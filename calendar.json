@@ -1,5 +1,5 @@
 {
- "at": 1796101167,
+ "at": 1796168535,
  "events": [
   {
    "title": "Chicago PMI",
@@ -52,7 +52,7 @@
   },
   {
    "title": "RCM/TIPP Economic Optimism",
-   "time": 1796137800,
+   "time": 1796137320,
    "impact": "Low",
    "forecast": "49.3",
    "previous": "48.5"
@@ -82,7 +82,7 @@
    "title": "Crude Oil Inventories",
    "time": 1796225400,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "1.0M",
    "previous": "1.1M"
   },
   {
@@ -96,14 +96,14 @@
    "title": "Unemployment Claims",
    "time": 1796304600,
    "impact": "Low",
-   "forecast": "190K",
+   "forecast": "192K",
    "previous": "189K"
   },
   {
    "title": "Final Services PMI",
    "time": 1796309100,
    "impact": "Low",
-   "forecast": "54.8",
+   "forecast": "54.7",
    "previous": "54.7"
   },
   {
@@ -124,7 +124,7 @@
    "title": "Natural Gas Storage",
    "time": 1796311800,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-21B",
    "previous": "-24B"
   },
   {
@@ -138,7 +138,7 @@
    "title": "Non-Farm Employment Change",
    "time": 1796391000,
    "impact": "High",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K"
   },
   {
