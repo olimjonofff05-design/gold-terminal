@@ -1,5 +1,5 @@
 {
- "at": 1796168535,
+ "at": 1796236505,
  "events": [
   {
    "title": "Chicago PMI",
@@ -124,7 +124,7 @@
    "title": "Natural Gas Storage",
    "time": 1796311800,
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B"
   },
   {
