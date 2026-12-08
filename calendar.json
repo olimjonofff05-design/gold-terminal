@@ -1,18 +1,18 @@
 {
- "at": 1796657940,
+ "at": 1796704799,
  "events": [
   {
    "title": "Consumer Credit m/m",
    "time": 1796673600,
    "impact": "Low",
-   "forecast": "14.2B",
+   "forecast": "12.6B",
    "previous": "27.8B"
   },
   {
    "title": "NFIB Small Business Index",
    "time": 1796727600,
    "impact": "Low",
-   "forecast": "98.3",
+   "forecast": "98.0",
    "previous": "97.8"
   },
   {
@@ -33,7 +33,7 @@
    "title": "Revised Nonfarm Productivity q/q",
    "time": 1796736600,
    "impact": "Low",
-   "forecast": "4.3%",
+   "forecast": "4.5%",
    "previous": "3.6%"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Trade Balance",
    "time": 1796736600,
    "impact": "Low",
-   "forecast": "-119.4B",
+   "forecast": "-119.3B",
    "previous": "-105.0B"
   },
   {
@@ -68,14 +68,14 @@
    "title": "Existing Home Sales",
    "time": 1796828400,
    "impact": "Low",
-   "forecast": "3.67B",
+   "forecast": "3.65B",
    "previous": "3.75M"
   },
   {
    "title": "Final Wholesale Inventories m/m",
    "time": 1796828400,
    "impact": "Low",
-   "forecast": "0.9%",
+   "forecast": "0.8%",
    "previous": "0.9%"
   },
   {
@@ -145,7 +145,7 @@
    "title": "Unemployment Claims",
    "time": 1796909400,
    "impact": "Low",
-   "forecast": "193K",
+   "forecast": "192K",
    "previous": "181K"
   },
   {
@@ -166,7 +166,7 @@
    "title": "Federal Budget Balance",
    "time": 1796929200,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-264.7B",
    "previous": "-404.1B"
   },
   {
