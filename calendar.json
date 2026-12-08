@@ -1,5 +1,5 @@
 {
- "at": 1796704799,
+ "at": 1796745605,
  "events": [
   {
    "title": "Consumer Credit m/m",
@@ -17,17 +17,17 @@
   },
   {
    "title": "ADP Weekly Employment Change",
-   "time": 1796735700,
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "time": 1796735760,
+   "time": 1796735640,
    "impact": "Low",
    "forecast": "",
    "previous": "21.0K"
+  },
+  {
+   "title": "ADP Weekly Employment Change",
+   "time": 1796735700,
+   "impact": "Low",
+   "forecast": "",
+   "previous": "16.5K"
   },
   {
    "title": "Revised Nonfarm Productivity q/q",
@@ -49,6 +49,13 @@
    "impact": "Low",
    "forecast": "-119.3B",
    "previous": "-105.0B"
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "time": 1796740200,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "10-y Bond Auction",
