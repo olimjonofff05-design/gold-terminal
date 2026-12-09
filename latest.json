@@ -1,16 +1,16 @@
 {
- "updatedAt": 1796379136,
+ "updatedAt": 1796823799,
  "brief": {
-  "date": "2026-12-04",
-  "at": 1796379135,
+  "date": "2026-12-09",
+  "at": 1796823798,
   "source": "Yahoo GC=F (spotga moslangan)",
-  "price": 3638.72998,
-  "changePct": 2.5,
-  "atrD1": 114.64644066123594,
-  "atrH1": 18.31843386304252,
+  "price": 3780.52002,
+  "changePct": 0.33,
+  "atrD1": 105.83850602900564,
+  "atrH1": 14.930510238110683,
   "bias": "NEYTRAL",
   "prob": 50,
-  "score": -24,
+  "score": -19,
   "factors": [
    {
     "key": "d1",
@@ -30,173 +30,162 @@
     "key": "h1",
     "label": "H1 konfluens",
     "weight": 15,
-    "value": 0.13,
-    "note": "H1 skor +13"
+    "value": -0.05,
+    "note": "H1 skor -5"
    },
    {
     "key": "ry",
     "label": "Real stavka (5 kun)",
     "weight": 15,
     "value": -1,
-    "note": "real stavka 5 kunda +12 b.p. (2.91%)"
+    "note": "real stavka 5 kunda +11 b.p. (2.89%)"
    },
    {
     "key": "dxy",
     "label": "Dollar (5 kun)",
     "weight": 10,
-    "value": -1,
-    "note": "DXY 5 kunda +1.18%"
+    "value": 0.21175136381618165,
+    "note": "DXY 5 kunda -0.21%"
    },
    {
     "key": "pd",
     "label": "Premium / Discount (D1)",
     "weight": 10,
-    "value": 0.38488731705707485,
-    "note": "narx kunlik diapazonning arzon qismida (33%)"
+    "value": -0.028381729821575764,
+    "note": "narx kunlik diapazonning qimmat qismida (51%)"
    },
    {
     "key": "cot",
     "label": "COT (fondlar pozitsiyasi)",
     "weight": 5,
     "value": 0,
-    "note": "fondlar long pozitsiyasi 3 yillik diapazonning 36% ida"
+    "note": "fondlar long pozitsiyasi 3 yillik diapazonning 31% ida"
    }
   ],
   "notes": [],
   "events": [
    {
-    "title": "Average Hourly Earnings m/m",
-    "time": 1796391000,
+    "title": "Federal Funds Rate",
+    "time": 1796842800,
     "impact": "High",
-    "forecast": "0.3%",
-    "previous": "0.4%"
+    "forecast": "4.25%",
+    "previous": "4.00%"
    },
    {
-    "title": "Non-Farm Employment Change",
-    "time": 1796391000,
+    "title": "FOMC Economic Projections",
+    "time": 1796842800,
     "impact": "High",
-    "forecast": "92K",
-    "previous": "165K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "time": 1796391000,
-    "impact": "High",
-    "forecast": "4.1%",
-    "previous": "4.1%"
-   },
-   {
-    "title": "Prelim UoM Consumer Sentiment",
-    "time": 1796396400,
-    "impact": "Medium",
-    "forecast": "53.4",
-    "previous": "51.0"
-   },
-   {
-    "title": "Prelim UoM Inflation Expectations",
-    "time": 1796396400,
-    "impact": "Medium",
     "forecast": "",
-    "previous": "4.3%"
+    "previous": ""
+   },
+   {
+    "title": "FOMC Statement",
+    "time": 1796842800,
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "FOMC Press Conference",
+    "time": 1796844600,
+    "impact": "High",
+    "forecast": "",
+    "previous": ""
    }
   ],
   "zones": [
    {
-    "lo": 3564.329833515625,
-    "hi": 3764.030028828125,
-    "score": 33,
+    "lo": 3770.420166484375,
+    "hi": 3805.920166484375,
+    "score": 14.5,
+    "tags": [
+     "H1 bearish OB",
+     "3775 yumaloq",
+     "H4 OTE",
+     "NY ochilishi",
+     "Osiyo high",
+     "H1 BSL (stoplar)",
+     "H1 teng cho'qqilar",
+     "3800 yumaloq",
+     "haftalik high",
+     "PDH",
+     "H4 BSL (stoplar)"
+    ],
+    "strength": "kuchli",
+    "side": 1
+   },
+   {
+    "lo": 3836.820068828125,
+    "hi": 3883.920166484375,
+    "score": 5.5,
+    "tags": [
+     "H1 bearish OB",
+     "H1 bearish FVG",
+     "3850 yumaloq",
+     "H4 BSL (stoplar)",
+     "3875 yumaloq"
+    ],
+    "strength": "kuchli",
+    "side": 1
+   },
+   {
+    "lo": 3985.52002,
+    "hi": 4054.320068828125,
+    "score": 8.5,
+    "tags": [
+     "H4 bearish FVG",
+     "D1 bearish FVG",
+     "4000 yumaloq",
+     "4025 yumaloq",
+     "H4 bearish OB",
+     "4050 yumaloq"
+    ],
+    "strength": "kuchli",
+    "side": 1
+   },
+   {
+    "lo": 3750,
+    "hi": 3757.62011765625,
+    "score": 4,
+    "tags": [
+     "3750 yumaloq",
+     "H1 teng tubliklar",
+     "PDL"
+    ],
+    "strength": "kuchli",
+    "side": -1
+   },
+   {
+    "lo": 3568.52002,
+    "hi": 3650,
+    "score": 16,
     "tags": [
      "D1 bullish FVG",
-     "H1 SSL (stoplar)",
      "H4 SSL (stoplar)",
      "H4 bullish OB",
-     "H1 bullish OB",
+     "haftalik low",
      "3575 yumaloq",
+     "H1 bullish OB",
      "H1 bullish FVG",
      "3600 yumaloq",
      "H4 bullish FVG",
-     "H4 OTE",
      "3625 yumaloq",
-     "PDL",
-     "H4 bearish FVG",
-     "3650 yumaloq",
-     "H1 bearish FVG",
-     "haftalik high",
-     "NY ochilishi",
-     "3675 yumaloq",
-     "H1 teng cho'qqilar",
-     "H4 teng cho'qqilar",
-     "3700 yumaloq",
-     "3725 yumaloq",
-     "H1 bearish OB",
-     "3750 yumaloq",
-     "H1 BSL (stoplar)",
-     "Osiyo high"
+     "H1 SSL (stoplar)",
+     "3650 yumaloq"
     ],
     "strength": "kuchli",
-    "side": 1
+    "side": -1
    },
    {
-    "lo": 3775,
-    "hi": 3819.22998,
-    "score": 10.5,
-    "tags": [
-     "3775 yumaloq",
-     "H1 BSL (stoplar)",
-     "PDH",
-     "H4 BSL (stoplar)",
-     "H4 bearish FVG",
-     "D1 bearish FVG",
-     "3800 yumaloq"
-    ],
-    "strength": "kuchli",
-    "side": 1
-   },
-   {
-    "lo": 3869.429931171875,
-    "hi": 3869.429931171875,
-    "score": 3,
-    "tags": [
-     "H1 BSL (stoplar)",
-     "H4 BSL (stoplar)"
-    ],
-    "strength": "o'rta",
-    "side": 1
-   },
-   {
-    "lo": 3533.429931171875,
-    "hi": 3554.22998,
-    "score": 5,
+    "lo": 3537.62011765625,
+    "hi": 3551.2202153125,
+    "score": 4,
     "tags": [
      "H1 bullish FVG",
      "H4 bullish FVG",
-     "3550 yumaloq",
-     "H1 SSL (stoplar)"
+     "3550 yumaloq"
     ],
     "strength": "kuchli",
-    "side": -1
-   },
-   {
-    "lo": 3472.22998,
-    "hi": 3515.72998,
-    "score": 2.5,
-    "tags": [
-     "H1 bullish FVG",
-     "3475 yumaloq",
-     "3500 yumaloq"
-    ],
-    "strength": "o'rta",
-    "side": -1
-   },
-   {
-    "lo": 3400,
-    "hi": 3400.62988234375,
-    "score": 3,
-    "tags": [
-     "3400 yumaloq",
-     "haftalik low"
-    ],
-    "strength": "o'rta",
     "side": -1
    }
   ],
@@ -206,159 +195,178 @@
     "main": true,
     "kind": "qaytish",
     "zone": {
-     "lo": 3564.329833515625,
-     "hi": 3764.030028828125,
-     "score": 33,
+     "lo": 3770.420166484375,
+     "hi": 3805.920166484375,
+     "score": 14.5,
      "tags": [
-      "D1 bullish FVG",
-      "H1 SSL (stoplar)",
-      "H4 SSL (stoplar)",
-      "H4 bullish OB",
-      "H1 bullish OB",
-      "3575 yumaloq",
-      "H1 bullish FVG",
-      "3600 yumaloq",
-      "H4 bullish FVG",
-      "H4 OTE",
-      "3625 yumaloq",
-      "PDL",
-      "H4 bearish FVG",
-      "3650 yumaloq",
-      "H1 bearish FVG",
-      "haftalik high",
-      "NY ochilishi",
-      "3675 yumaloq",
-      "H1 teng cho'qqilar",
-      "H4 teng cho'qqilar",
-      "3700 yumaloq",
-      "3725 yumaloq",
       "H1 bearish OB",
-      "3750 yumaloq",
+      "3775 yumaloq",
+      "H4 OTE",
+      "NY ochilishi",
+      "Osiyo high",
       "H1 BSL (stoplar)",
-      "Osiyo high"
+      "H1 teng cho'qqilar",
+      "3800 yumaloq",
+      "haftalik high",
+      "PDH",
+      "H4 BSL (stoplar)"
      ],
      "strength": "kuchli",
      "side": 1
     },
-    "entry": 3664.179931171875,
-    "sl": 3768.6096372938855,
-    "tp1": 3400.62988234375,
-    "tp2": 3275.3142349973377,
-    "tp1Tag": "3400 yumaloq",
-    "tp2Tag": "3.7R",
-    "rr1": 2.5,
-    "rr2": 3.7
+    "entry": 3788.170166484375,
+    "sl": 3809.6527940439028,
+    "tp1": 3745.2049113653193,
+    "tp2": 3650,
+    "tp1Tag": "2R",
+    "tp2Tag": "D1 bullish FVG",
+    "rr1": 2,
+    "rr2": 6.4
    },
    {
     "dir": 1,
     "main": true,
     "kind": "qaytish",
     "zone": {
-     "lo": 3533.429931171875,
-     "hi": 3554.22998,
-     "score": 5,
+     "lo": 3750,
+     "hi": 3757.62011765625,
+     "score": 4,
      "tags": [
-      "H1 bullish FVG",
-      "H4 bullish FVG",
-      "3550 yumaloq",
-      "H1 SSL (stoplar)"
+      "3750 yumaloq",
+      "H1 teng tubliklar",
+      "PDL"
      ],
      "strength": "kuchli",
      "side": -1
     },
-    "entry": 3543.8299555859376,
-    "sl": 3528.8503227061146,
-    "tp1": 3573.7892213455834,
-    "tp2": 3638.72998,
-    "tp1Tag": "2R",
-    "tp2Tag": "hozirgi narx",
-    "rr1": 2,
-    "rr2": 6.3
+    "entry": 3753.810058828125,
+    "sl": 3741.8656506376365,
+    "tp1": 3780.52002,
+    "tp2": 3836.820068828125,
+    "tp1Tag": "hozirgi narx",
+    "tp2Tag": "H1 bearish OB",
+    "rr1": 2.2,
+    "rr2": 6.9
    }
   ],
   "invalid": null,
-  "nyOpen": 3671.929931171875,
-  "pdh": 3779.030028828125,
-  "pdl": 3638.329833515625,
+  "nyOpen": 3785.62011765625,
+  "pdh": 3805.920166484375,
+  "pdl": 3753.820068828125,
   "macro": {
    "realYield": {
-    "last": 2.91,
-    "prev5": 2.79,
-    "date": "2026-12-02"
+    "last": 2.89,
+    "prev5": 2.78,
+    "date": "2026-12-07"
    },
    "nominal": {
-    "last": 5.07,
-    "prev5": 4.91,
-    "date": "2026-12-02"
+    "last": 5.01,
+    "prev5": 4.93,
+    "date": "2026-12-07"
    },
    "dxy": {
-    "last": 105.24199676513672,
-    "prev5": 104.01000213623047,
-    "date": "2026-12-04"
+    "last": 104.61799621582031,
+    "prev5": 104.83999633789062,
+    "date": "2026-12-09"
    },
    "dxySource": "DXY"
   },
   "cot": {
-   "date": "2026-11-24",
-   "net": 101411,
-   "netPrev": 102942,
-   "index3y": 36.372144352539586
+   "date": "2026-12-01",
+   "net": 92294,
+   "netPrev": 101411,
+   "index3y": 31.440117282381134
   },
-  "narrative": "Kunlik trend pasayishni ko'rsatayotgan bo'lsa ham, H4 vaqt oralig'ida yuqori cho'qqilar sindirilyapti va narx kunlik diapazonning arzon qismida turibdi. Shuning uchun bozorda aniq ustunlik yo'q va bugun diapazon kuni bo'lishi ehtimoli yuqori. Shuni ham unutmaslik kerakki, dollar kuchayib, real stavkalar biroz ko'tarilgan, buning ustiga bugun NFP kabi kuchli yangiliklar chiqishi kutilmoqda."
+  "narrative": "D1 trend pastga bosim o'tkazayotgan bo'lsa ham, H4 struktura yuqoriga harakatni qo'llab-quvvatlayapti va real stavkalar o'sayotgani oltinni ushlab turibdi. Bugun FOMC yig'ilishi va stavka qarori chiqqani uchun bozor ehtiyotkor holatda turibdi va aniq yo'nalish yo'q. Shuning uchun diapazondan qaytish strategiyasi ma'qul."
  },
  "prevEval": {
-  "date": "2026-11-30",
+  "date": "2026-12-04",
   "bias": "NEYTRAL",
   "prob": 50,
-  "biasOk": false,
-  "close": 3628.62988234375,
-  "ref": 3709.24999965625,
+  "biasOk": true,
+  "close": 3762.920166484375,
+  "ref": 3671.929931171875,
   "plans": [
    {
     "dir": -1,
     "main": true,
-    "entry": 3705.4000240703126,
-    "result": "ishga tushmadi",
-    "r": 0
+    "entry": 3664.179931171875,
+    "result": "SL",
+    "r": -1
    },
    {
     "dir": 1,
     "main": true,
-    "entry": 3636.399902,
-    "result": "ochiq",
+    "entry": 3543.8299555859376,
+    "result": "ishga tushmadi",
     "r": 0
    }
   ]
  },
  "stats": {
-  "days": 19,
-  "biasOk": 8,
-  "biasAcc": 42,
-  "trades": 15,
+  "days": 20,
+  "biasOk": 9,
+  "biasAcc": 45,
+  "trades": 16,
   "wins": 6,
-  "totalR": 5.6
+  "totalR": 4.6
  },
  "upcoming": [
   {
-   "title": "Average Hourly Earnings m/m",
-   "time": 1796391000,
+   "title": "Federal Funds Rate",
+   "time": 1796842800,
    "impact": "High",
-   "forecast": "0.3%",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "time": 1796842800,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Statement",
+   "time": 1796842800,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "FOMC Press Conference",
+   "time": 1796844600,
+   "impact": "High",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Core CPI m/m",
+   "time": 1796909400,
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "Core CPI y/y",
+   "time": 1796909400,
+   "impact": "High",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "title": "CPI m/m",
+   "time": 1796909400,
+   "impact": "High",
+   "forecast": "-0.1%",
    "previous": "0.4%"
   },
   {
-   "title": "Non-Farm Employment Change",
-   "time": 1796391000,
+   "title": "CPI y/y",
+   "time": 1796909400,
    "impact": "High",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "title": "Unemployment Rate",
-   "time": 1796391000,
-   "impact": "High",
-   "forecast": "4.1%",
-   "previous": "4.1%"
+   "forecast": "3.7%",
+   "previous": "3.7%"
   }
  ]
 }
