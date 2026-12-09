@@ -1,5 +1,5 @@
 {
- "at": 1796745605,
+ "at": 1796780821,
  "events": [
   {
    "title": "Consumer Credit m/m",
@@ -89,7 +89,7 @@
    "title": "Crude Oil Inventories",
    "time": 1796830200,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "1.5M",
    "previous": "3.3M"
   },
   {
@@ -159,7 +159,7 @@
    "title": "Natural Gas Storage",
    "time": 1796916600,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-27B",
    "previous": "-24B"
   },
   {
