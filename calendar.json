@@ -1,5 +1,5 @@
 {
- "at": 1796823792,
+ "at": 1796877689,
  "events": [
   {
    "title": "Consumer Credit m/m",
@@ -75,7 +75,7 @@
    "title": "Existing Home Sales",
    "time": 1796828400,
    "impact": "Low",
-   "forecast": "3.65B",
+   "forecast": "3.65M",
    "previous": "3.75M"
   },
   {
