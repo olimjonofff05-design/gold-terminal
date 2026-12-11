@@ -520,5 +520,29 @@
     "r": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "bias": "NEYTRAL",
+  "prob": 50,
+  "biasOk": false,
+  "close": 3828.300049,
+  "ref": 3785.62011765625,
+  "plans": [
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3788.170166484375,
+    "result": "SL",
+    "r": -1
+   },
+   {
+    "dir": 1,
+    "main": true,
+    "entry": 3753.810058828125,
+    "result": "SL",
+    "r": -1
+   }
+  ]
  }
 ]
