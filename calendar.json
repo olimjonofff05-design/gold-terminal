@@ -1,5 +1,5 @@
 {
- "at": 1797283739,
+ "at": 1797349145,
  "events": [
   {
    "title": "FOMC Member Musalem Speaks",
@@ -33,14 +33,14 @@
    "title": "PPI m/m",
    "time": 1797341400,
    "impact": "High",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%"
   },
   {
    "title": "Empire State Manufacturing Index",
    "time": 1797341400,
    "impact": "Low",
-   "forecast": "10.3",
+   "forecast": "10.4",
    "previous": "7.8"
   },
   {
@@ -61,7 +61,7 @@
    "title": "TIC Long-Term Purchases",
    "time": 1797368400,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "164.2B",
    "previous": "155.3B"
   },
   {
@@ -96,7 +96,7 @@
    "title": "Capacity Utilization Rate",
    "time": 1797430500,
    "impact": "Low",
-   "forecast": "76.8%",
+   "forecast": "76.7%",
    "previous": "76.4%"
   },
   {
@@ -124,14 +124,14 @@
    "title": "Business Inventories m/m",
    "time": 1797433200,
    "impact": "Low",
-   "forecast": "0.6%",
+   "forecast": "0.7%",
    "previous": "0.5%"
   },
   {
    "title": "NAHB Housing Market Index",
    "time": 1797433200,
    "impact": "Low",
-   "forecast": "25",
+   "forecast": "26",
    "previous": "25"
   },
   {
@@ -145,7 +145,7 @@
    "title": "Philly Fed Manufacturing Index",
    "time": 1797514200,
    "impact": "Medium",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3"
   },
   {
@@ -180,7 +180,7 @@
    "title": "Pending Home Sales m/m",
    "time": 1797519600,
    "impact": "Low",
-   "forecast": "1.0%",
+   "forecast": "-0.1%",
    "previous": "-4.7%"
   },
   {
@@ -194,7 +194,7 @@
    "title": "Current Account",
    "time": 1797600600,
    "impact": "Low",
-   "forecast": "-324B",
+   "forecast": "-327B",
    "previous": "-246B"
   },
   {
