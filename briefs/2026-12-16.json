@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-16",
+ "at": 1797406200,
+ "source": "Yahoo GC=F (spotga moslangan)",
+ "price": 3683.98999,
+ "changePct": 1.32,
+ "atrD1": 106.06676432266691,
+ "atrH1": 14.163978021077371,
+ "bias": "SHORT",
+ "prob": 55,
+ "score": -32,
+ "factors": [
+  {
+   "key": "d1",
+   "label": "D1 struktura va EMA",
+   "weight": 25,
+   "value": -1,
+   "note": "kunlik trend pastga"
+  },
+  {
+   "key": "h4",
+   "label": "H4 struktura",
+   "weight": 20,
+   "value": -1,
+   "note": "H4 da past cho'qqilar sindirilyapti"
+  },
+  {
+   "key": "h1",
+   "label": "H1 konfluens",
+   "weight": 15,
+   "value": 0.03,
+   "note": "H1 skor +3"
+  },
+  {
+   "key": "ry",
+   "label": "Real stavka (5 kun)",
+   "weight": 15,
+   "value": 1,
+   "note": "real stavka 5 kunda -11 b.p. (2.78%)"
+  },
+  {
+   "key": "dxy",
+   "label": "Dollar (5 kun)",
+   "weight": 10,
+   "value": -1,
+   "note": "DXY 5 kunda +1.21%"
+  },
+  {
+   "key": "pd",
+   "label": "Premium / Discount (D1)",
+   "weight": 10,
+   "value": 0.7492470561467924,
+   "note": "narx kunlik diapazonning arzon qismida (16%)"
+  },
+  {
+   "key": "cot",
+   "label": "COT (fondlar pozitsiyasi)",
+   "weight": 5,
+   "value": 0,
+   "note": "fondlar long pozitsiyasi 3 yillik diapazonning 35% ida"
+  }
+ ],
+ "notes": [
+  "bugun yuqori ta'sirli yangilik bor, ehtimol 55% bilan cheklandi"
+ ],
+ "events": [
+  {
+   "title": "Core Retail Sales m/m",
+   "time": 1797427800,
+   "impact": "High",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
+  {
+   "title": "Retail Sales m/m",
+   "time": 1797427800,
+   "impact": "High",
+   "forecast": "0.0%",
+   "previous": "0.2%"
+  }
+ ],
+ "zones": [
+  {
+   "lo": 3734.98999,
+   "hi": 3751.290038828125,
+   "score": 10,
+   "tags": [
+    "H1 BSL (stoplar)",
+    "PDH",
+    "H4 BSL (stoplar)",
+    "H1 bearish FVG",
+    "H4 bearish FVG",
+    "H1 bearish OB",
+    "3750 yumaloq"
+   ],
+   "strength": "kuchli",
+   "side": 1
+  },
+  {
+   "lo": 3757.290038828125,
+   "hi": 3757.290038828125,
+   "score": 3,
+   "tags": [
+    "H1 BSL (stoplar)",
+    "H4 BSL (stoplar)"
+   ],
+   "strength": "o'rta",
+   "side": 1
+  },
+  {
+   "lo": 3992.689941171875,
+   "hi": 4007.59008765625,
+   "score": 5,
+   "tags": [
+    "H4 bearish FVG",
+    "D1 bearish FVG",
+    "4000 yumaloq"
+   ],
+   "strength": "kuchli",
+   "side": 1
+  },
+  {
+   "lo": 3675,
+   "hi": 3688.7018503515624,
+   "score": 5.5,
+   "tags": [
+    "3675 yumaloq",
+    "H4 OTE",
+    "H4 bullish FVG",
+    "Osiyo low"
+   ],
+   "strength": "kuchli",
+   "side": -1
+  },
+  {
+   "lo": 3575,
+   "hi": 3663.890136484375,
+   "score": 18,
+   "tags": [
+    "3575 yumaloq",
+    "D1 bullish FVG",
+    "H4 bullish OB",
+    "H1 bullish OB",
+    "H1 bullish FVG",
+    "3600 yumaloq",
+    "H4 bullish FVG",
+    "3625 yumaloq",
+    "H4 SSL (stoplar)",
+    "H1 SSL (stoplar)",
+    "haftalik low",
+    "3650 yumaloq",
+    "PDL"
+   ],
+   "strength": "kuchli",
+   "side": -1
+  },
+  {
+   "lo": 3544.790038828125,
+   "hi": 3558.390136484375,
+   "score": 4,
+   "tags": [
+    "H1 bullish FVG",
+    "H4 bullish FVG",
+    "3550 yumaloq"
+   ],
+   "strength": "kuchli",
+   "side": -1
+  }
+ ],
+ "plans": [
+  {
+   "dir": -1,
+   "main": true,
+   "kind": "qaytish",
+   "zone": {
+    "lo": 3734.98999,
+    "hi": 3751.290038828125,
+    "score": 10,
+    "tags": [
+     "H1 BSL (stoplar)",
+     "PDH",
+     "H4 BSL (stoplar)",
+     "H1 bearish FVG",
+     "H4 bearish FVG",
+     "H1 bearish OB",
+     "3750 yumaloq"
+    ],
+    "strength": "kuchli",
+    "side": 1
+   },
+   "entry": 3743.1400144140625,
+   "sl": 3754.8310333333943,
+   "tp1": 3688.7018503515624,
+   "tp2": 3663.890136484375,
+   "tp1Tag": "3675 yumaloq",
+   "tp2Tag": "3575 yumaloq",
+   "rr1": 4.7,
+   "rr2": 6.8
+  },
+  {
+   "dir": -1,
+   "main": true,
+   "kind": "qaytish",
+   "zone": {
+    "lo": 3757.290038828125,
+    "hi": 3757.290038828125,
+    "score": 3,
+    "tags": [
+     "H1 BSL (stoplar)",
+     "H4 BSL (stoplar)"
+    ],
+    "strength": "o'rta",
+    "side": 1
+   },
+   "entry": 3757.290038828125,
+   "sl": 3768.621221244987,
+   "tp1": 3734.6276739944014,
+   "tp2": 3688.7018503515624,
+   "tp1Tag": "2R",
+   "tp2Tag": "3675 yumaloq",
+   "rr1": 2,
+   "rr2": 6.1
+  },
+  {
+   "dir": 1,
+   "main": false,
+   "kind": "qaytish",
+   "zone": {
+    "lo": 3675,
+    "hi": 3688.7018503515624,
+    "score": 5.5,
+    "tags": [
+     "3675 yumaloq",
+     "H4 OTE",
+     "H4 bullish FVG",
+     "Osiyo low"
+    ],
+    "strength": "kuchli",
+    "side": -1
+   },
+   "entry": 3681.8509251757814,
+   "sl": 3670.5197427589196,
+   "tp1": 3734.98999,
+   "tp2": 3757.290038828125,
+   "tp1Tag": "H1 BSL (stoplar)",
+   "tp2Tag": "H1 BSL (stoplar)",
+   "rr1": 4.7,
+   "rr2": 6.7
+  }
+ ],
+ "invalid": {
+  "price": 3734.98999,
+  "text": "H4 shami oxirgi H4 cho'qqisidan yuqorida yopilsa, short ssenariy bekor"
+ },
+ "nyOpen": 3695.890136484375,
+ "pdh": 3734.98999,
+ "pdl": 3663.890136484375,
+ "macro": {
+  "realYield": {
+   "last": 2.78,
+   "prev5": 2.89,
+   "date": "2026-12-14"
+  },
+  "nominal": {
+   "last": 4.86,
+   "prev5": 5.01,
+   "date": "2026-12-14"
+  },
+  "dxy": {
+   "last": 106.00499725341797,
+   "prev5": 104.73999786376953,
+   "date": "2026-12-16"
+  },
+  "dxySource": "DXY"
+ },
+ "cot": {
+  "date": "2026-12-08",
+  "net": 98851,
+  "netPrev": 92294,
+  "index3y": 34.987260147252144
+ },
+ "narrative": "D1 va H4 kunlik trendlari pastga qarab ishlayapti, dollar oxirgi besh kunda 1.2% dan ziyod kuchaydi. Real stavkalar biroz pasaygan bo'lsa ham, texnik struktura to'liq sotuvchilar tarafida qolmoqda. Bugun savdo paytida Core Retail Sales kabi muhim yangiliklar chiqishi sababli ehtiyotkor bo'lish kerak."
+}

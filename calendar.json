@@ -1,5 +1,5 @@
 {
- "at": 1797349145,
+ "at": 1797406199,
  "events": [
   {
    "title": "FOMC Member Musalem Speaks",
@@ -117,7 +117,7 @@
    "title": "Flash Services PMI",
    "time": 1797432300,
    "impact": "Low",
-   "forecast": "54.4",
+   "forecast": "54.5",
    "previous": "54.7"
   },
   {
@@ -131,14 +131,14 @@
    "title": "NAHB Housing Market Index",
    "time": 1797433200,
    "impact": "Low",
-   "forecast": "26",
+   "forecast": "25",
    "previous": "25"
   },
   {
    "title": "Crude Oil Inventories",
    "time": 1797435000,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "2.1M",
    "previous": "2.4M"
   },
   {
@@ -180,21 +180,21 @@
    "title": "Pending Home Sales m/m",
    "time": 1797519600,
    "impact": "Low",
-   "forecast": "-0.1%",
+   "forecast": "0.2%",
    "previous": "-4.7%"
   },
   {
    "title": "Natural Gas Storage",
    "time": 1797521400,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-43B",
    "previous": "-23B"
   },
   {
    "title": "Current Account",
    "time": 1797600600,
    "impact": "Low",
-   "forecast": "-327B",
+   "forecast": "-328B",
    "previous": "-246B"
   },
   {
