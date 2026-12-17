@@ -575,5 +575,36 @@
     "r": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "bias": "SHORT",
+  "prob": 55,
+  "biasOk": true,
+  "close": 3656.83007765625,
+  "ref": 3695.890136484375,
+  "plans": [
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3743.1400144140625,
+    "result": "ishga tushmadi",
+    "r": 0
+   },
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3757.290038828125,
+    "result": "ishga tushmadi",
+    "r": 0
+   },
+   {
+    "dir": 1,
+    "main": false,
+    "entry": 3681.8509251757814,
+    "result": "SL",
+    "r": -1
+   }
+  ]
  }
 ]
