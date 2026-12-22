@@ -1,5 +1,5 @@
 {
- "at": 1797951356,
+ "at": 1797972392,
  "events": [
   {
    "title": "ADP Weekly Employment Change",
@@ -61,7 +61,7 @@
    "title": "Durable Goods Orders m/m",
    "time": 1798032600,
    "impact": "Low",
-   "forecast": "-0.5%",
+   "forecast": "-0.7%",
    "previous": "0.2%"
   },
   {
@@ -89,14 +89,14 @@
    "title": "Crude Oil Inventories",
    "time": 1798039800,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-0.9M",
    "previous": "-2.1M"
   },
   {
    "title": "Natural Gas Storage",
    "time": 1798045200,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-100B",
    "previous": "-55B"
   },
   {
