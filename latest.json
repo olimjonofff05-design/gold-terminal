@@ -1,16 +1,16 @@
 {
- "updatedAt": 1797951357,
+ "updatedAt": 1798007870,
  "brief": {
-  "date": "2026-12-22",
-  "at": 1797951357,
+  "date": "2026-12-23",
+  "at": 1798007863,
   "source": "Yahoo GC=F (spotga moslangan)",
-  "price": 3606.310059,
-  "changePct": -1.15,
-  "atrD1": 103.0060597530077,
-  "atrH1": 14.634339801821506,
+  "price": 3593.590088,
+  "changePct": -0.79,
+  "atrD1": 97.8127732607495,
+  "atrH1": 11.876804804264555,
   "bias": "SHORT",
-  "prob": 68,
-  "score": -60,
+  "prob": 55,
+  "score": -70,
   "factors": [
    {
     "key": "d1",
@@ -30,29 +30,29 @@
     "key": "h1",
     "label": "H1 konfluens",
     "weight": 15,
-    "value": -0.37,
-    "note": "H1 skor -37"
+    "value": -0.52,
+    "note": "H1 skor -52"
    },
    {
     "key": "ry",
     "label": "Real stavka (5 kun)",
     "weight": 15,
-    "value": -0.4999999999999982,
-    "note": "real stavka 5 kunda +5 b.p. (2.84%)"
+    "value": -0.900000000000003,
+    "note": "real stavka 5 kunda +9 b.p. (2.87%)"
    },
    {
     "key": "dxy",
     "label": "Dollar (5 kun)",
     "weight": 10,
-    "value": -0.31876464429498874,
-    "note": "DXY 5 kunda +0.32%"
+    "value": -0.5590198465287965,
+    "note": "DXY 5 kunda +0.56%"
    },
    {
     "key": "pd",
     "label": "Premium / Discount (D1)",
     "weight": 10,
-    "value": 0.11482479697779605,
-    "note": "narx kunlik diapazonning arzon qismida (45%)"
+    "value": 0.23109602007949567,
+    "note": "narx kunlik diapazonning arzon qismida (39%)"
    },
    {
     "key": "cot",
@@ -62,28 +62,43 @@
     "note": "fondlar long pozitsiyasi 3 yillik diapazonning 39% ida"
    }
   ],
-  "notes": [],
+  "notes": [
+   "bugun yuqori ta'sirli yangilik bor, ehtimol 55% bilan cheklandi"
+  ],
   "events": [
    {
-    "title": "CB Consumer Confidence",
-    "time": 1797951600,
+    "title": "Core PCE Price Index m/m",
+    "time": 1798032600,
+    "impact": "High",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "Final GDP q/q",
+    "time": 1798032600,
+    "impact": "High",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+   },
+   {
+    "title": "Final GDP Price Index q/q",
+    "time": 1798032600,
     "impact": "Medium",
-    "forecast": "101.6",
-    "previous": "103.3"
+    "forecast": "1.9%",
+    "previous": "1.9%"
    }
   ],
   "zones": [
    {
-    "lo": 3621.110107828125,
-    "hi": 3675,
-    "score": 11,
+    "lo": 3632.98999034375,
+    "hi": 3681.98999034375,
+    "score": 11.5,
     "tags": [
-     "Osiyo high",
+     "PDH",
      "H1 BSL (stoplar)",
-     "3625 yumaloq",
      "H4 bearish FVG",
-     "H4 OTE",
      "H1 bearish OB",
+     "H4 OTE",
      "3650 yumaloq",
      "H4 bearish OB",
      "3675 yumaloq"
@@ -92,53 +107,43 @@
     "side": 1
    },
    {
-    "lo": 3684.91015665625,
-    "hi": 3732.110107828125,
-    "score": 11.5,
+    "lo": 3696.290039171875,
+    "hi": 3700.890136828125,
+    "score": 4,
     "tags": [
-     "H1 BSL (stoplar)",
-     "PDH",
      "H4 BSL (stoplar)",
      "H1 bearish FVG",
-     "H4 bearish OB",
-     "3700 yumaloq",
-     "3725 yumaloq",
+     "3700 yumaloq"
+    ],
+    "strength": "kuchli",
+    "side": 1
+   },
+   {
+    "lo": 3736.48999034375,
+    "hi": 3743.48999034375,
+    "score": 5,
+    "tags": [
+     "H4 BSL (stoplar)",
+     "H1 bearish FVG",
      "H4 bearish FVG"
     ],
     "strength": "kuchli",
     "side": 1
    },
    {
-    "lo": 3747.41015665625,
-    "hi": 3750,
-    "score": 3,
+    "lo": 3572.189941515625,
+    "hi": 3575,
+    "score": 2.5,
     "tags": [
-     "haftalik high",
-     "3750 yumaloq"
+     "PDL",
+     "3575 yumaloq"
     ],
     "strength": "o'rta",
-    "side": 1
-   },
-   {
-    "lo": 3571.710205484375,
-    "hi": 3609.610107828125,
-    "score": 10.5,
-    "tags": [
-     "H4 bullish OB",
-     "3575 yumaloq",
-     "H1 bullish FVG",
-     "Osiyo low",
-     "NY ochilishi",
-     "3600 yumaloq",
-     "PDL",
-     "haftalik low"
-    ],
-    "strength": "kuchli",
     "side": -1
    },
    {
-    "lo": 3534.91015665625,
-    "hi": 3550,
+    "lo": 3546.290039171875,
+    "hi": 3559.890136828125,
     "score": 4,
     "tags": [
      "H1 bullish FVG",
@@ -149,8 +154,8 @@
     "side": -1
    },
    {
-    "lo": 3430.710205484375,
-    "hi": 3430.710205484375,
+    "lo": 3442.090088,
+    "hi": 3442.090088,
     "score": 3,
     "tags": [
      "H1 SSL (stoplar)",
@@ -166,16 +171,15 @@
     "main": true,
     "kind": "qaytish",
     "zone": {
-     "lo": 3621.110107828125,
-     "hi": 3675,
-     "score": 11,
+     "lo": 3632.98999034375,
+     "hi": 3681.98999034375,
+     "score": 11.5,
      "tags": [
-      "Osiyo high",
+      "PDH",
       "H1 BSL (stoplar)",
-      "3625 yumaloq",
       "H4 bearish FVG",
-      "H4 OTE",
       "H1 bearish OB",
+      "H4 OTE",
       "3650 yumaloq",
       "H4 bearish OB",
       "3675 yumaloq"
@@ -183,98 +187,87 @@
      "strength": "kuchli",
      "side": 1
     },
-    "entry": 3648.0550539140622,
-    "sl": 3678.6585849504554,
-    "tp1": 3550,
-    "tp2": 3430.710205484375,
-    "tp1Tag": "H1 bullish FVG",
-    "tp2Tag": "H1 SSL (stoplar)",
-    "rr1": 3.2,
-    "rr2": 7.1
+    "entry": 3657.48999034375,
+    "sl": 3684.959191544816,
+    "tp1": 3593.590088,
+    "tp2": 3559.890136828125,
+    "tp1Tag": "hozirgi narx",
+    "tp2Tag": "H1 bullish FVG",
+    "rr1": 2.3,
+    "rr2": 3.6
    },
    {
     "dir": -1,
     "main": true,
     "kind": "qaytish",
     "zone": {
-     "lo": 3684.91015665625,
-     "hi": 3732.110107828125,
-     "score": 11.5,
+     "lo": 3696.290039171875,
+     "hi": 3700.890136828125,
+     "score": 4,
      "tags": [
-      "H1 BSL (stoplar)",
-      "PDH",
       "H4 BSL (stoplar)",
       "H1 bearish FVG",
-      "H4 bearish OB",
-      "3700 yumaloq",
-      "3725 yumaloq",
-      "H4 bearish FVG"
+      "3700 yumaloq"
      ],
      "strength": "kuchli",
      "side": 1
     },
-    "entry": 3708.5101322421874,
-    "sl": 3735.7686927785803,
-    "tp1": 3609.610107828125,
-    "tp2": 3550,
-    "tp1Tag": "H4 bullish OB",
-    "tp2Tag": "H1 bullish FVG",
-    "rr1": 3.6,
-    "rr2": 5.8
+    "entry": 3698.590088,
+    "sl": 3708.0915318434118,
+    "tp1": 3681.98999034375,
+    "tp2": 3670.5882577316556,
+    "tp1Tag": "PDH",
+    "tp2Tag": "2.9R",
+    "rr1": 1.7,
+    "rr2": 2.9
    },
    {
     "dir": 1,
     "main": false,
     "kind": "qaytish",
     "zone": {
-     "lo": 3571.710205484375,
-     "hi": 3609.610107828125,
-     "score": 10.5,
+     "lo": 3572.189941515625,
+     "hi": 3575,
+     "score": 2.5,
      "tags": [
-      "H4 bullish OB",
-      "3575 yumaloq",
-      "H1 bullish FVG",
-      "Osiyo low",
-      "NY ochilishi",
-      "3600 yumaloq",
       "PDL",
-      "haftalik low"
+      "3575 yumaloq"
      ],
-     "strength": "kuchli",
+     "strength": "o'rta",
      "side": -1
     },
-    "entry": 3590.66015665625,
-    "sl": 3568.0516205339195,
-    "tp1": 3684.91015665625,
-    "tp2": 3747.41015665625,
-    "tp1Tag": "H1 BSL (stoplar)",
-    "tp2Tag": "haftalik high",
-    "rr1": 4.2,
-    "rr2": 6.9
+    "entry": 3573.5949707578125,
+    "sl": 3564.0935269144006,
+    "tp1": 3593.590088,
+    "tp2": 3632.98999034375,
+    "tp1Tag": "hozirgi narx",
+    "tp2Tag": "PDH",
+    "rr1": 2.1,
+    "rr2": 6.3
    }
   ],
   "invalid": {
-   "price": 3684.91015665625,
+   "price": 3696.290039171875,
    "text": "H4 shami oxirgi H4 cho'qqisidan yuqorida yopilsa, short ssenariy bekor"
   },
-  "nyOpen": 3590.0102543125,
-  "pdh": 3684.91015665625,
-  "pdl": 3605.710205484375,
+  "nyOpen": 3585.689941515625,
+  "pdh": 3632.98999034375,
+  "pdl": 3572.189941515625,
   "macro": {
    "realYield": {
-    "last": 2.84,
-    "prev5": 2.79,
-    "date": "2026-12-18"
+    "last": 2.87,
+    "prev5": 2.78,
+    "date": "2026-12-21"
    },
    "nominal": {
-    "last": 4.98,
-    "prev5": 4.88,
-    "date": "2026-12-18"
+    "last": 5.02,
+    "prev5": 4.86,
+    "date": "2026-12-21"
    },
    "dxy": {
-    "last": 106.05699920654297,
+    "last": 106.31099700927734,
     "prev5": 105.72000122070312,
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    },
    "dxySource": "DXY"
   },
@@ -284,43 +277,43 @@
    "netPrev": 107629,
    "index3y": 39.34694054194414
   },
-  "narrative": "Kunlik va to'rt soatlik grafikda trend pastga qarab ishlayapti, dollar va real stavkalar so'nggi kunlarda biroz o'sdi. Oltin kunlik diapazonning arzon qismida tursa ham, yuqori taymfreymlardagi pasayish bosimi ustunlik qilmoqda. Bugun CB Consumer Confidence e'lon qilinadi, bu yangilik kutilmagan natija bersa qisqa muddatli qarshi harakat tug'dirishi mumkin."
+  "narrative": "Kunlik va to'rt soatlik grafikdagi struktura pastga qarab ishlayapti, real stavkalar va dollar besh kunda bir oz o'sdi. Narx kunlik diapazonning arzon qismida turgani uchun bitta qarshi omil bor, lekin umumiy bosim pastga qaratilgan. Bugun yuqori ta'sirli yangiliklar chiqqani bois ehtiyotkorlik muhim."
  },
  "prevEval": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "bias": "SHORT",
-  "prob": 67,
-  "biasOk": true,
-  "close": 3617.530029,
-  "ref": 3668.5,
+  "prob": 68,
+  "biasOk": false,
+  "close": 3604.090088,
+  "ref": 3590.0102543125,
   "plans": [
    {
     "dir": -1,
     "main": true,
-    "entry": 3649.7001953125,
-    "result": "TP1",
-    "r": 1.4
+    "entry": 3648.0550539140622,
+    "result": "ochiq",
+    "r": 0
    },
    {
     "dir": -1,
     "main": true,
-    "entry": 3705.4741696777346,
+    "entry": 3708.5101322421874,
     "result": "ishga tushmadi",
     "r": 0
    },
    {
     "dir": 1,
     "main": false,
-    "entry": 3613.4000244140625,
+    "entry": 3590.66015665625,
     "result": "ochiq",
     "r": 0
    }
   ]
  },
  "stats": {
-  "days": 26,
+  "days": 27,
   "biasOk": 12,
-  "biasAcc": 46,
+  "biasAcc": 44,
   "trades": 23,
   "wins": 8,
   "totalR": 4.1
