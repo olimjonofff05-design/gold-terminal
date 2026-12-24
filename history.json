@@ -730,5 +730,36 @@
     "r": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "bias": "SHORT",
+  "prob": 68,
+  "biasOk": false,
+  "close": 3640.93994134375,
+  "ref": 3582.8999026875,
+  "plans": [
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3602.100098,
+    "result": "SL",
+    "r": -1
+   },
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3654.699951515625,
+    "result": "ochiq",
+    "r": 0
+   },
+   {
+    "dir": 1,
+    "main": false,
+    "entry": 3582.6499026875,
+    "result": "TP1",
+    "r": 2.3
+   }
+  ]
  }
 ]
