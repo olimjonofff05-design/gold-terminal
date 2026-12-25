@@ -761,5 +761,36 @@
     "r": 2.3
    }
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "bias": "SHORT",
+  "prob": 68,
+  "biasOk": false,
+  "close": 3637.890136484375,
+  "ref": 3577.32983434375,
+  "plans": [
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3657.3225846523437,
+    "result": "ochiq",
+    "r": 0
+   },
+   {
+    "dir": -1,
+    "main": true,
+    "entry": 3690.229980828125,
+    "result": "ishga tushmadi",
+    "r": 0
+   },
+   {
+    "dir": 1,
+    "main": false,
+    "entry": 3626.0299075859375,
+    "result": "ishga tushmadi",
+    "r": 0
+   }
+  ]
  }
 ]
