@@ -1,5 +1,5 @@
 {
- "at": 1798450790,
+ "at": 1798489389,
  "events": [
   {
    "title": "Goods Trade Balance",
@@ -14,6 +14,13 @@
    "impact": "Low",
    "forecast": "0.5%",
    "previous": "0.9%"
+  },
+  {
+   "title": "President Trump Speaks",
+   "time": 1798468200,
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "HPI m/m",
