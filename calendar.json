@@ -1,5 +1,5 @@
 {
- "at": 1798489389,
+ "at": 1798513867,
  "events": [
   {
    "title": "Goods Trade Balance",
@@ -47,7 +47,7 @@
    "title": "Chicago PMI",
    "time": 1798641900,
    "impact": "Low",
-   "forecast": "56.1",
+   "forecast": "56.2",
    "previous": "57.4"
   },
   {
@@ -68,7 +68,7 @@
    "title": "Unemployment Claims",
    "time": 1798723800,
    "impact": "Low",
-   "forecast": "189K",
+   "forecast": "188K",
    "previous": "181K"
   },
   {
