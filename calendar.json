@@ -1,5 +1,5 @@
 {
- "at": 1798570531,
+ "at": 1798590148,
  "events": [
   {
    "title": "Goods Trade Balance",
@@ -54,7 +54,7 @@
    "title": "Crude Oil Inventories",
    "time": 1798644600,
    "impact": "Low",
-   "forecast": "-0.5M",
+   "forecast": "0.5M",
    "previous": "0.8M"
   },
   {
@@ -75,7 +75,7 @@
    "title": "Natural Gas Storage",
    "time": 1798731000,
    "impact": "Low",
-   "forecast": "",
+   "forecast": "-92B",
    "previous": "-101B"
   },
   {
